@@ -1,6 +1,6 @@
 # PulseDesk AI — UI/UX Design System
 
-> **Figma / Design Reference:** `<ADD_YOUR_FIGMA_LINK_IF_AVAILABLE>`
+> **Visual Walkthrough & Live Screens:** [docs/PRESENTATION.md](PRESENTATION.md) | [Live App](https://test-certificate.vercel.app/)
 
 ## 1. Visual Identity & Color Tokens
 
@@ -53,3 +53,14 @@ PulseDesk AI uses a clean, high-contrast SaaS palette defined via CSS custom pro
 5. **Ticket Detail & AI Triage (`/tickets/[id]`)** — Full customer context, quick status bar, AI Triage & editable draft reply panel.
 6. **AI Support Copilot (`/ai-copilot`)** — Real-time streaming AI chat with quick prompts and live ticket context toggle.
 7. **Workspace Settings (`/settings`)** — Profile, workspace title, and default AI tone configuration.
+
+## 6. Captured Production Screens
+
+| Screen | Preview |
+|---|---|
+| Landing Page | ![Landing](screenshots/01-landing.png) |
+| Dashboard Overview | ![Dashboard](screenshots/02-dashboard.png) |
+| Tickets Table | ![Tickets](screenshots/03-tickets.png) |
+| AI Triage Panel | ![AI Triage](screenshots/04-ai-triage.png) |
+| AI Copilot Stream | ![AI Copilot](screenshots/05-ai-copilot.png) |
+| Mobile View (390px) | ![Mobile](screenshots/06-mobile-dashboard.png) |

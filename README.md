@@ -6,8 +6,8 @@ PulseDesk AI is a full-stack, responsive SaaS dashboard built with **Next.js (Ap
 
 ## Quick Evaluation Links
 
-- **Live Deployed App:** `<ADD_YOUR_VERCEL_URL_HERE>`
-- **Project Walkthrough Video:** `<ADD_YOUR_LOOM_OR_YOUTUBE_LINK_HERE>`
+- **Live Deployed App:** [https://test-certificate.vercel.app/](https://test-certificate.vercel.app/)
+- **Project Walkthrough & Presentation:** [docs/PRESENTATION.md](docs/PRESENTATION.md)
 - **UI/UX Design System:** [docs/DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md)
 - **AI Development & Prompt Engineering Docs:** [docs/AI_DEVELOPMENT.md](docs/AI_DEVELOPMENT.md)
 - **Testing Report:** [docs/TESTING_REPORT.md](docs/TESTING_REPORT.md)
@@ -16,6 +16,18 @@ PulseDesk AI is a full-stack, responsive SaaS dashboard built with **Next.js (Ap
 Use the **Sign in with Demo Account** button on `/login` or enter:
 - **Email:** `demo@pulsedesk.ai`
 - **Password:** `DemoPass123!`
+
+---
+
+## Application Screenshots
+
+| Dashboard Overview | Support Queue & Filters |
+|---|---|
+| ![Dashboard Overview](docs/screenshots/02-dashboard.png) | ![Tickets Table](docs/screenshots/03-tickets.png) |
+
+| AI Ticket Triage | Streaming AI Copilot |
+|---|---|
+| ![AI Triage](docs/screenshots/04-ai-triage.png) | ![AI Copilot](docs/screenshots/05-ai-copilot.png) |
 
 ---
 
