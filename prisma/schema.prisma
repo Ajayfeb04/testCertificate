@@ -1,0 +1,56 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String      @id @default(cuid())
+  name          String
+  email         String      @unique
+  passwordHash  String
+  role          String      @default("USER")
+  workspaceName String      @default("PulseDesk Workspace")
+  aiTone        String      @default("empathetic")
+  createdAt     DateTime    @default(now())
+  updatedAt     DateTime    @updatedAt
+  tickets       Ticket[]
+  aiMessages    AiMessage[]
+}
+
+model Ticket {
+  id            String   @id @default(cuid())
+  title         String
+  description   String
+  customerName  String
+  customerEmail String
+  status        String   @default("OPEN")
+  priority      String   @default("MEDIUM")
+  category      String   @default("GENERAL")
+  sentiment     String   @default("NEUTRAL")
+  aiSummary     String?
+  aiDraftReply  String?
+  userId        String
+  user          User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@index([userId, status])
+  @@index([userId, priority])
+  @@index([userId, createdAt])
+}
+
+model AiMessage {
+  id        String   @id @default(cuid())
+  role      String
+  content   String
+  provider  String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@index([userId, createdAt])
+}
